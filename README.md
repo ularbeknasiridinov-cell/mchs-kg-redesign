@@ -1,5 +1,9 @@
 # МЧС КР — новый дизайн сайта
 
+## 👉 [Открыть сайт](https://ularbeknasiridinov-cell.github.io/mchs-kg-redesign/)
+
+https://ularbeknasiridinov-cell.github.io/mchs-kg-redesign/
+
 Концепт обновлённого сайта Министерства чрезвычайных ситуаций Кыргызской Республики.
 
 - Три языка: кыргызский, русский, английский (переключатель вверху).
