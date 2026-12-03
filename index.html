@@ -734,7 +734,7 @@ async function wxLoad(){
     const [f,a,kg]=await Promise.all([
       fetch(`https://api.open-meteo.com/v1/forecast?${base}&current=temperature_2m,relative_humidity_2m,weather_code,wind_speed_10m,wind_direction_10m,pressure_msl,is_day&hourly=temperature_2m,weather_code,is_day&daily=weather_code,temperature_2m_max,temperature_2m_min,wind_speed_10m_max&timezone=Asia%2FBishkek&forecast_days=6&wind_speed_unit=ms`).then(r=>r.json()),
       fetch(`https://air-quality-api.open-meteo.com/v1/air-quality?${base}&current=us_aqi`).then(r=>r.json()).catch(()=>null),
-      fetch('api/meteo-kg').then(r=>r.ok?r.json():null).catch(()=>null)]);
+      fetch('api/meteo-kg').then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>fetch('data/meteo-kg.json?'+Date.now()).then(r=>r.ok?r.json():null)).catch(()=>null)]);
     if(!f.current)throw 0;
     wxData={f,aqi:a&&a.current?a.current.us_aqi:null,kg};
   }catch(e){if(!wxData)wxData={err:1}}
