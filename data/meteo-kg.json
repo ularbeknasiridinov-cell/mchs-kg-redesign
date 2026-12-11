@@ -12,27 +12,27 @@
   {
    "date": "2026-12-12",
    "night": {
-    "icon": "https://www.meteo.kg/uploads/files/w27-1720369497.png",
-    "min": -5,
-    "max": -3
+    "icon": "https://www.meteo.kg/uploads/files/w31-1720369953.png",
+    "min": -2,
+    "max": 0
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": 2,
-    "max": 4
+    "min": 3,
+    "max": 5
    }
   },
   {
    "date": "2026-12-13",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -6,
-    "max": -4
+    "min": -5,
+    "max": -3
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w26-1720369497.png",
-    "min": 1,
-    "max": 3
+    "min": 3,
+    "max": 5
    }
   },
   {
@@ -52,43 +52,53 @@
    "date": "2026-12-15",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -8,
-    "max": -6
+    "min": -10,
+    "max": -8
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": -4,
-    "max": -2
+    "min": -5,
+    "max": -3
    }
   },
   {
    "date": "2026-12-16",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -8,
-    "max": -6
+    "min": -11,
+    "max": -9
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": -4,
-    "max": -2
+    "min": -6,
+    "max": -4
    }
   },
   {
    "date": "2026-12-17",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -8,
-    "max": -6
+    "min": -11,
+    "max": -9
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": 0,
-    "max": 2
+    "min": -3,
+    "max": -1
    }
   },
   {
-   "date": "2026-12-18"
+   "date": "2026-12-18",
+   "night": {
+    "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
+    "min": -10,
+    "max": -8
+   },
+   "day": {
+    "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
+    "min": -1,
+    "max": 1
+   }
   }
  ]
 }
