@@ -13,13 +13,13 @@
    "date": "2026-12-20",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -8,
-    "max": -6
+    "min": -7,
+    "max": -5
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": 0,
-    "max": 2
+    "min": 1,
+    "max": 3
    }
   },
   {
@@ -31,16 +31,16 @@
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w31-1720369953.png",
-    "min": -3,
-    "max": -1
+    "min": -2,
+    "max": 0
    }
   },
   {
    "date": "2026-12-22",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w31-1720369953.png",
-    "min": -9,
-    "max": -7
+    "min": -12,
+    "max": -10
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w31-1720369953.png",
@@ -52,8 +52,8 @@
    "date": "2026-12-23",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -14,
-    "max": -12
+    "min": -16,
+    "max": -14
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
@@ -65,8 +65,8 @@
    "date": "2026-12-24",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -15,
-    "max": -13
+    "min": -16,
+    "max": -14
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
@@ -78,17 +78,27 @@
    "date": "2026-12-25",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -15,
-    "max": -13
+    "min": -14,
+    "max": -12
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": -6,
-    "max": -4
+    "min": -8,
+    "max": -6
    }
   },
   {
-   "date": "2026-12-26"
+   "date": "2026-12-26",
+   "night": {
+    "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
+    "min": -14,
+    "max": -12
+   },
+   "day": {
+    "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
+    "min": -7,
+    "max": -5
+   }
   }
  ]
 }
