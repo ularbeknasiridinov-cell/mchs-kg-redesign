@@ -2,20 +2,7 @@
  "source": "https://www.meteo.kg/forecast",
  "days": [
   {
-   "date": "2026-12-26",
-   "day": {
-    "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": -9,
-    "max": -7
-   }
-  },
-  {
    "date": "2026-12-27",
-   "night": {
-    "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -15,
-    "max": -13
-   },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
     "min": -8,
@@ -99,6 +86,9 @@
     "min": 2,
     "max": 4
    }
+  },
+  {
+   "date": "2027-01-03"
   }
  ]
 }
