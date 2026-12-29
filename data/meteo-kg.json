@@ -13,8 +13,8 @@
    "date": "2026-12-30",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -10,
-    "max": -8
+    "min": -11,
+    "max": -9
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
@@ -26,69 +26,79 @@
    "date": "2026-12-31",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -13,
-    "max": -11
+    "min": -14,
+    "max": -12
    },
    "day": {
-    "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": -2,
-    "max": 0
+    "icon": "https://www.meteo.kg/uploads/files/w31-1720369953.png",
+    "min": -1,
+    "max": 1
    }
   },
   {
    "date": "2027-01-01",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -11,
-    "max": -9
+    "min": -9,
+    "max": -7
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": 0,
-    "max": 2
+    "min": 2,
+    "max": 4
    }
   },
   {
    "date": "2027-01-02",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -10,
-    "max": -8
+    "min": -7,
+    "max": -5
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": 1,
-    "max": 3
+    "min": 4,
+    "max": 6
    }
   },
   {
    "date": "2027-01-03",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -10,
-    "max": -8
+    "min": -6,
+    "max": -4
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
-    "min": 1,
-    "max": 3
+    "min": 3,
+    "max": 5
    }
   },
   {
    "date": "2027-01-04",
    "night": {
     "icon": "https://www.meteo.kg/uploads/files/w29-1720369260.png",
-    "min": -9,
-    "max": -7
+    "min": -6,
+    "max": -4
    },
    "day": {
     "icon": "https://www.meteo.kg/uploads/files/w26-1720369497.png",
-    "min": 2,
-    "max": 4
+    "min": 1,
+    "max": 3
    }
   },
   {
-   "date": "2027-01-05"
+   "date": "2027-01-05",
+   "night": {
+    "icon": "https://www.meteo.kg/uploads/files/w27-1720369497.png",
+    "min": -7,
+    "max": -5
+   },
+   "day": {
+    "icon": "https://www.meteo.kg/uploads/files/w1-1720369260.png",
+    "min": 0,
+    "max": 2
+   }
   }
  ]
 }
